@@ -958,6 +958,8 @@ fs.writeFileSync(
   fontFace + themeCss + fs.readFileSync(path.join(root, "src", "site.css"), "utf8"),
 );
 fs.copyFileSync(path.join(root, "src", "site.js"), path.join(dist, "assets", "site.js"));
+// Static policy page for the iOS résumé app (kept as authored; not generated from content.json).
+fs.copyFileSync(path.join(root, "src", "privacy.html"), path.join(dist, "privacy.html"));
 const imagesDir = path.join(root, "src", "images");
 if (fs.existsSync(imagesDir)) {
   fs.mkdirSync(path.join(dist, "assets", "images"), { recursive: true });
